@@ -30,7 +30,7 @@ body {
 .course:hover {
   background: #f9f7f6;
   border-color: var(--color-primary, #053bed);
-  transform: scale(1.05); /* POP effect */
+  transform: scale(1.02); /* POP effect */
   box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
 }
 
@@ -85,7 +85,7 @@ a.btn {
 .btn:hover,
 a.btn:hover {
   background: #021a7c;
-  transform: scale(1.08);
+  transform: scale(1.05);
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
 }
 /* Course Detail Page */
