@@ -10,6 +10,17 @@ nav{
   z-index: 11;
 }
 
+
+.nav__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px;     /* gives height */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
 .window-scroll{
   background: #2e3b63;
   box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);

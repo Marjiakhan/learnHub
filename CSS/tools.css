@@ -7,15 +7,17 @@ body {
   color: #333;
 }
 
-.container {
+
+ .container {
   width: 90%;
   max-width: 1000px;
-  margin: 30px auto;
+  margin: 100px auto 30px auto; /* 🔑 pushes content below navbar */
   background: #fff;
   padding: 25px;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
+
 
 h1 {
   text-align: center;
