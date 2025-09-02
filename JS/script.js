@@ -84,7 +84,7 @@ loginButton.addEventListener('click', (event) => {
     if (foundUser) {
         // alert("Login Successful!");
         // Redirect or perform other actions for a successful login
-        location.href = "index.html";
+        location.href = "../index.html";
     } else {
         alert("Invalid username or password. Please try again or sign up.");
     }
