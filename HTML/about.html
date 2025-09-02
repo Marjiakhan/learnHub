@@ -37,7 +37,6 @@
     </ul>
   </div>
 </nav>
-
     <div class="team">
       <h1>Meet our teachers</h1>
 
@@ -205,5 +204,22 @@
     </script>
     <!-- <script src="main.js"></script> -->
   <!-- <script src="../JS/index.js"></script> -->
+ <script>
+  function adjustContentSpacing() {
+    const nav = document.querySelector("nav");
+    const firstSection = document.querySelector(".team"); // can be hero/about/etc.
+
+    if (nav && firstSection) {
+      firstSection.style.marginTop = nav.offsetHeight + "px";
+    }
+  }
+
+  // Run when page loads
+  window.addEventListener("DOMContentLoaded", adjustContentSpacing);
+
+  // Run again if window is resized (for mobile/tablet responsiveness)
+  window.addEventListener("resize", adjustContentSpacing);
+</script>
+
   </body>
 </html>
