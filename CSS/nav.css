@@ -1,0 +1,82 @@
+/* navbar */
+nav{
+    background-color: #daedf9;
+    /* background-color: #2e3b63; */
+  width: 100vw;
+  height: 5rem;
+  position:  fixed;
+  top : 0;
+  z-index: 11;
+}
+
+.window-scroll{
+  background: #2e3b63;
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+
+}
+.nav__container {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+    padding: 0 2rem; /* Adds horizontal breathing room */
+}
+
+nav button {
+  display: none;
+}
+
+.nav__menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.nav__menu a {
+  font-size: 0.9rem;
+
+   font-weight: 500;
+   transition: color 0.3s ease;
+  /* transition: var(--transition); */
+  color: #424890;
+  /* color: #002147; or any color you prefer */
+  text-decoration: none; /* optional: removes underline */
+}
+
+
+/* .nav__menu a {
+  font-size: 0.9rem;
+  transition: var(--transition);
+} */
+
+.nav__menu a:hover {
+  color: #D4A017;;
+}
+
+.nav__logo {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+.nav-icon {
+  width: 24px;               /* Slightly larger for better visibility */
+  height: 24px;
+  display: inline-block;     /* Ensures it aligns well with text */
+  vertical-align: middle;    /* Keeps it centered with the text */
+  margin-right: 8px;         /* Adds a bit more breathing room */
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+
+  gap: 0.5rem;
+}
+
