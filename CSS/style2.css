@@ -593,6 +593,25 @@ header {
   font-weight: 600;
 }
 
+.footer-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #000; /* black background */
+  color: #fff; /* white text */
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.footer-btn:hover {
+  background-color: #333; /* slightly lighter black on hover */
+}
+
 
 .footer-image {
   display: block;
